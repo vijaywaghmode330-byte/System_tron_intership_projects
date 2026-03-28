@@ -1,0 +1,193 @@
+========================================================
+  LINKEDIN POSTS — MERN STACK PROJECTS
+  Tag: @Systemtron in all posts
+========================================================
+
+────────────────────────────────────────
+POST 1: 🔢 MERN Calculator
+────────────────────────────────────────
+
+🔢 Just built a full-stack Calculator using the MERN Stack! 🚀
+
+What started as a simple calculator turned into a complete full-stack application — and I'm genuinely proud of how it came out!
+
+💡 What I built:
+✅ React + Vite frontend with a stunning cyberpunk neon UI
+✅ Express.js REST API backend
+✅ MongoDB to persist calculation history
+✅ Tailwind CSS for pixel-perfect styling
+✅ Full CRUD: save, view & clear calculation history
+
+🛠 Tech Stack:
+• MongoDB — storing calculation history
+• Express.js — RESTful API
+• React 18 + Vite — blazing fast frontend
+• Node.js — server runtime
+• Tailwind CSS — utility-first styling
+
+🎯 Key learnings:
+→ Building a proxy between Vite dev server & Express
+→ Structuring RESTful API routes cleanly
+→ Creating smooth animations purely with CSS keyframes
+→ Managing React state for complex calculator logic
+
+The neon green retro-futuristic UI was my personal touch — sometimes you have to make dev work visually exciting! 💚
+
+Huge shoutout to @Systemtron for the guidance and inspiration throughout this project! 🙌
+
+#MERN #MongoDB #Express #React #NodeJS #TailwindCSS #WebDevelopment #FullStack #JavaScript #Vite #Frontend #Backend #Calculator #Programming #100DaysOfCode #WebDev #Coding #Developer #Tech #OpenToWork
+
+
+────────────────────────────────────────
+POST 2: 🎬 MERN Netflix Clone
+────────────────────────────────────────
+
+🎬 I built a Netflix Clone with the MERN Stack — and it's FULLY functional! 🍿
+
+Yes, you read that right. A complete streaming platform UI with real user authentication, a movie database, and a gorgeous dark interface.
+
+Here's everything packed inside:
+
+🔐 Authentication System:
+• User registration & login
+• JWT tokens for secure sessions
+• Passwords hashed with bcryptjs
+
+🎥 Movie Features:
+• Browse movies by genre
+• Search functionality
+• Hero banner with featured content
+• My List / Watchlist
+• Auto-seeded movie database on first launch
+
+💅 UI/UX Highlights:
+• Pixel-perfect Netflix-style dark theme
+• Smooth hover animations on movie cards
+• Fully responsive — mobile to desktop
+• Row-based layout like the real Netflix!
+
+🛠 Full Tech Stack:
+→ MongoDB + Mongoose — movie & user data
+→ Express.js — REST API with auth routes
+→ React 18 + React Router — SPA routing
+→ Vite — 10x faster than CRA
+→ Tailwind CSS — rapid, consistent styling
+→ JWT + bcryptjs — secure auth
+
+This project taught me so much about real-world authentication flows, protected routes, and building scalable APIs. 
+
+Massive thanks to @Systemtron for pushing me to build projects that actually challenge you! 💯
+
+Drop a 🍿 in the comments if you'd want to see the code walkthrough!
+
+#MERN #Netflix #Clone #FullStack #MongoDB #ExpressJS #React #NodeJS #TailwindCSS #JWT #Authentication #WebDev #JavaScript #Vite #Programming #SoftwareEngineering #100DaysOfCode #Tech #Developer
+
+
+────────────────────────────────────────
+POST 3: ✅ MERN Todo App
+────────────────────────────────────────
+
+✅ Built the most feature-packed Todo App you've ever seen — with the MERN Stack! 📋
+
+"Just build a todo app" — they said. So I did. But I couldn't stop adding features 😅
+
+Here's what's inside:
+
+📊 Stats Dashboard:
+• Total, Active, and Completed task counts — live and reactive
+
+🗂 Task Management:
+• Create tasks with one click
+• Edit inline
+• Delete with smooth animations
+• Bulk clear completed tasks
+
+🎨 Priority System:
+• 🔴 High | 🟡 Medium | 🟢 Low
+• Color-coded border indicators per task
+
+📁 Categories:
+• Work, Personal, Shopping, Health, Other
+• Filter tasks by category instantly
+
+📅 Due Dates:
+• Attach dates to tasks
+• Never miss a deadline!
+
+🔍 Advanced Filtering:
+• All / Active / Completed views
+• Category filter
+• Animated slide-in for each task
+
+🛠 Tech Stack:
+→ MongoDB — persisting all todos
+→ Express.js — full CRUD API (GET, POST, PUT, DELETE)
+→ React 18 + Vite — reactive, snappy UI
+→ Tailwind CSS — clean pastel minimal design
+→ Node.js — backend runtime
+
+The biggest challenge? Making the UX feel truly smooth — animations, transitions, and instant feedback with optimistic UI updates!
+
+Huge thanks to @Systemtron — this community keeps me building every day! 🔥
+
+Comment your favourite feature below! 👇
+
+#MERN #TodoApp #FullStack #MongoDB #Express #React #NodeJS #TailwindCSS #Vite #CRUD #WebDevelopment #JavaScript #Frontend #Backend #Programming #ProductivityApp #100DaysOfCode #Developer #Tech
+
+
+────────────────────────────────────────
+POST 4: 🎮 MERN Connect 4 Game
+────────────────────────────────────────
+
+🎮 I built Connect 4 as a full-stack MERN application — with AI! 🤖
+
+When someone says "build a game with MERN," most people stop at a simple frontend. I took it further — way further!
+
+🕹 Game Features:
+• 🆚 2-Player local mode (same device)
+• 🤖 vs AI mode with strategic intelligence
+• Animated chip drop with bounce physics
+• Win detection across all 4 directions (horizontal, vertical, diagonal)
+• Winning chips glow and pulse
+• Draw detection when board is full
+
+🧠 AI Logic:
+• Priority 1: Win if possible
+• Priority 2: Block the player from winning
+• Priority 3: Prefer center columns (optimal Connect 4 strategy)
+• 600ms "thinking" delay for realistic feel
+
+📊 Full Backend Integration:
+• Every game result saved to MongoDB
+• Real-time leaderboard showing top winners
+• Game history with timestamps and modes
+
+🎨 UI Details:
+• Retro arcade aesthetic with "Press Start 2P" font
+• Neon purple glow effects
+• Animated neon title with flicker effect
+• Chip drop animation with cubic-bezier physics
+• Fully responsive board layout
+
+🛠 Tech Stack:
+→ MongoDB + Mongoose — game results & leaderboard
+→ Express.js — REST API (save results, leaderboard aggregation)
+→ React 18 + Vite — game state management with hooks
+→ Node.js — backend
+→ Tailwind CSS — dark arcade theme
+
+The MongoDB aggregation pipeline for the leaderboard was genuinely fun to build — grouping by winner name and counting wins!
+
+This project really stretched my skills in game logic, animation, and state management.
+
+Shoutout to @Systemtron for always inspiring us to go beyond the basics! 🙌
+
+Drop a 🎮 if you want a full code breakdown!
+
+#MERN #Connect4 #GameDev #FullStack #MongoDB #Express #React #NodeJS #TailwindCSS #AI #WebGame #JavaScript #Vite #Programming #100DaysOfCode #WebDevelopment #Developer #GameDevelopment #Tech #Systemtron
+
+========================================================
+  END OF POSTS
+  Remember to: Tag @Systemtron, add screenshots/demo GIFs, 
+  and post during peak hours (Tue–Thu, 8–10am or 5–7pm)
+========================================================

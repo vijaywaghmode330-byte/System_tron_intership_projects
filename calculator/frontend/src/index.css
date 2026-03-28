@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0f;
+  min-height: 100vh;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 10px #00ff88, 0 0 20px #00ff8844; }
+  50% { box-shadow: 0 0 20px #00ff88, 0 0 40px #00ff8866, 0 0 60px #00ff8822; }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes btn-press {
+  0% { transform: scale(1); }
+  50% { transform: scale(0.93); }
+  100% { transform: scale(1); }
+}
+
+.btn-press {
+  animation: btn-press 0.15s ease;
+}
+
+.glow-green {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+.calc-screen {
+  background: linear-gradient(180deg, #001a0a 0%, #000d05 100%);
+  border: 1px solid #00ff8833;
+  position: relative;
+  overflow: hidden;
+}
+
+.calc-screen::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00ff88, transparent);
+  animation: scanline 3s linear infinite;
+}
+
+.history-item {
+  transition: all 0.2s ease;
+}
+.history-item:hover {
+  background: rgba(0, 255, 136, 0.05);
+}

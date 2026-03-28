@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Exo 2', sans-serif;
+  background: #0f0f1a;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@keyframes dropIn {
+  0%   { transform: translateY(-400px); opacity: 0; }
+  60%  { transform: translateY(8px); }
+  80%  { transform: translateY(-4px); }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes winPulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.18); }
+}
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes neonFlicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.4; }
+}
+
+.cell-drop  { animation: dropIn 0.45s cubic-bezier(.25,.46,.45,.94) forwards; }
+.win-cell   { animation: winPulse 0.65s ease-in-out infinite; }
+.fade-up    { animation: fadeSlideUp 0.4s ease forwards; }
+.neon-title { animation: neonFlicker 3s infinite; }
+
+.player1-chip { background: radial-gradient(circle at 35% 35%, #ff8080, #e50914); box-shadow: 0 0 10px #e5091466; }
+.player2-chip { background: radial-gradient(circle at 35% 35%, #ffe580, #f59e0b); box-shadow: 0 0 10px #f59e0b66; }
+.win-chip-1   { box-shadow: 0 0 20px #e50914, 0 0 40px #e5091488 !important; }
+.win-chip-2   { box-shadow: 0 0 20px #f59e0b, 0 0 40px #f59e0b88 !important; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: #6366f1; border-radius: 4px; }

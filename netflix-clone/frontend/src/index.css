@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #141414;
+  font-family: 'DM Sans', sans-serif;
+  color: white;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #141414; }
+::-webkit-scrollbar-thumb { background: #E50914; border-radius: 4px; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.fade-in { animation: fadeIn 0.5s ease forwards; }
+.slide-right { animation: slideRight 0.4s ease forwards; }
+
+.movie-card {
+  transition: transform 0.3s ease, z-index 0s;
+}
+.movie-card:hover {
+  transform: scale(1.08);
+  z-index: 10;
+}
+
+.hero-gradient {
+  background: linear-gradient(180deg, transparent 0%, rgba(20,20,20,0.8) 70%, #141414 100%),
+              linear-gradient(90deg, rgba(20,20,20,0.9) 0%, transparent 50%);
+}
+
+.navbar-blur {
+  background: linear-gradient(180deg, rgba(0,0,0,0.9) 0%, transparent 100%);
+}
+
+.genre-pill {
+  transition: all 0.2s ease;
+}
+.genre-pill:hover, .genre-pill.active {
+  background: #E50914;
+  border-color: #E50914;
+}
+
+.row-scroll {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.row-scroll::-webkit-scrollbar { display: none; }
